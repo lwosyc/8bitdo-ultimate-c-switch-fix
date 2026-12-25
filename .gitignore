@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.dat
+*.bin
+*.nsp
+*.log
+out/
+dist/
+build/
+stock_backups/
+patched/
